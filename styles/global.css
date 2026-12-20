@@ -73,6 +73,12 @@ a {
     text-decoration: none;
     color: inherit;
 }
+a:hover {
+    background: var(--brand-gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
 
 ul[role="list"] {
     list-style: none;
